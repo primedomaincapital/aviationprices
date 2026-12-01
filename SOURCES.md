@@ -35,3 +35,9 @@ Two new photos were added November 19, 2026 (Pexels License, free for commercial
 - `images/jet-inflight-blue.jpg` — Pexels photo 40989644, "A sleek private jet soars through a clear blue sky" by stelios BK — https://www.pexels.com/photo/private-jet-flying-against-clear-blue-sky-40989644/ — hero for article 6.
 
 The `.cta-sec` background in articles 1–6 was repointed from the missing `photo-12366198.jpg` to `images/jet-night-apron.jpg`. Articles 7–8 were left untouched; their `.cta-sec` still references the missing `photo-12366198.jpg`.
+
+
+## December 1, 2026 — jet-night-apron.jpg replaced
+
+- `images/jet-night-apron.jpg` — Pexels photo 20640898, "Rear three-quarter private-jet close-up in a hangar, polished floor" by Abdelmoughit LAHBABI — https://www.pexels.com/photo/20640898/ — Pexels License, December 1, 2026. Same filename, no HTML change; referenced by `index.html` (image and JSON-LD) and articles 1–9 (hero for articles 4 and 9, and the `.cta-sec` background in all nine articles).
+- The previous `images/jet-night-apron.jpg` (night-apron shot) is replaced and no longer in the repo — it was a near-duplicate of `images/jet-night-airstairs.jpg` (same jet, same night apron).
